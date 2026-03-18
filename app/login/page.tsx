@@ -4,9 +4,7 @@ import { useState, useEffect, FormEvent, ChangeEvent } from 'react';
 import { useRouter } from 'next/navigation';
 
 const API_BASE: string =
-// process.env.NEXT_PUBLIC_API_URL || 'https://crm-api.vasifytech.com/api';
-// process.env.NEXT_PUBLIC_API_URL || 'https://vasifycrm-backend.onrender.com/api';
-process.env.NEXT_PUBLIC_API_URL || 'http://localhost:5000/api';
+process.env.NEXT_PUBLIC_API_URL || 'https://crm-api.vasifytech.com/api';
 interface LoginResponse {
   token?: string;
   user?: {
